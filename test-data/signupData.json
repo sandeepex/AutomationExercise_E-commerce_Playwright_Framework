@@ -1,0 +1,17 @@
+{
+  "name": "Automation User",
+  "title": "Mr",
+  "birthDay": "10",
+  "birthMonth": "5",
+  "birthYear": "1995",
+  "firstName": "Automation",
+  "lastName": "User",
+  "company": "QA Practice",
+  "address1": "10 Test Street",
+  "address2": "Suite 1",
+  "country": "United States",
+  "state": "Texas",
+  "city": "Austin",
+  "zipcode": "73301",
+  "mobile": "5551234567"
+}
